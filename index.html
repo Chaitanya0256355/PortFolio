@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Chaitanya Edki – Computer Engineering Student | Java | Android | Web Developer" />
+  <title>Chaitanya Edki · Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Custom cursor -->
+  <div class="cursor-dot" id="cursor-dot"></div>
+  <div class="cursor-ring" id="cursor-ring"></div>
+
+  <!-- ═══ NAVBAR ═══ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#home" class="nav-logo">CE<em>.</em></a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#internship">Internship</a></li>
+        <li><a href="#certifications">Certs</a></li>
+        <li><a href="#contact" class="nav-cta">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ═══ HERO ═══ -->
+  <section class="hero" id="home">
+    <canvas id="hero-canvas"></canvas>
+    <div class="hero-inner">
+      <div class="hero-left">
+        <div class="hero-badge"><span class="pulse-dot"></span> Open to Opportunities</div>
+        <h1 class="hero-name">
+          <span class="word-reveal">Chaitanya</span>
+          <span class="word-reveal accent-lime">Edki</span>
+        </h1>
+        <div class="hero-role-wrap">
+          <span id="typed-text"></span><span class="blink-cursor">_</span>
+        </div>
+        <p class="hero-sub">BTech Computer Engineering &nbsp;·&nbsp; NMIMS Shirpur &nbsp;·&nbsp; Class of 2027</p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn-lime"><span>View Projects</span> <i class="fas fa-arrow-right"></i></a>
+          <a href="#contact" class="btn-ghost">Say Hello <i class="fas fa-envelope"></i></a>
+        </div>
+        <div class="hero-socials">
+          <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+          <a href="mailto:chaitanya@email.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+        </div>
+      </div>
+      <div class="hero-right">
+        <div class="orbit-system">
+          <div class="orbit-center"><i class="fas fa-laptop-code"></i></div>
+          <div class="orbit r1">
+            <div class="orb-dot" style="--a:0deg"><i class="fab fa-java"></i></div>
+            <div class="orb-dot" style="--a:120deg"><i class="fab fa-android"></i></div>
+            <div class="orb-dot" style="--a:240deg"><i class="fab fa-html5"></i></div>
+          </div>
+          <div class="orbit r2">
+            <div class="orb-dot" style="--a:60deg"><i class="fas fa-database"></i></div>
+            <div class="orb-dot" style="--a:180deg"><i class="fab fa-python"></i></div>
+            <div class="orb-dot" style="--a:300deg"><i class="fas fa-fire"></i></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Floating chips -->
+    <div class="chip c1"><strong>3+</strong> Projects</div>
+    <div class="chip c2"><strong>90%</strong> SSC</div>
+    <div class="chip c3"><i class="fab fa-java"></i> Java Dev</div>
+    <!-- Scroll hint -->
+    <div class="scroll-hint">
+      <span>scroll</span>
+      <div class="scroll-bar"><div class="scroll-thumb"></div></div>
+    </div>
+  </section>
+
+  <!-- ═══ ABOUT ═══ -->
+  <section class="section" id="about">
+    <div class="sec-num">01</div>
+    <div class="container">
+      <div class="sec-head">
+        <h2>About <em>Me</em></h2>
+        <div class="underline"></div>
+      </div>
+      <div class="about-grid">
+        <div class="about-text reveal-up">
+          <p class="big-quote">I build things that <em>matter.</em></p>
+          <p class="body-text">Passionate Computer Engineering student at NMIMS Shirpur with strong skills in Java, Web Development, and Android. I love transforming ideas into functional, real-world applications with clean code and great UX.</p>
+          <p class="body-text">My goal is to contribute to innovative products while continuously growing as an engineer.</p>
+          <div class="stats-row">
+            <div class="stat reveal-up"><span class="sval">3+</span><span class="slabel">Projects</span></div>
+            <div class="stat reveal-up"><span class="sval">6+</span><span class="slabel">Technologies</span></div>
+            <div class="stat reveal-up"><span class="sval">90%</span><span class="slabel">SSC Score</span></div>
+          </div>
+        </div>
+        <div class="edu-timeline reveal-up">
+          <h3 class="col-title"><i class="fas fa-graduation-cap"></i> Education</h3>
+          <div class="tl">
+            <div class="tl-item">
+              <div class="tl-marker"></div>
+              <div class="tl-card">
+                <span class="tl-year">2023 – 2027</span>
+                <h4>BTech – Computer Engineering</h4>
+                <p>NMIMS Shirpur</p>
+              </div>
+            </div>
+            <div class="tl-item">
+              <div class="tl-marker"></div>
+              <div class="tl-card">
+                <span class="tl-year score">81.20%</span>
+                <h4>Diploma – Computer Engineering</h4>
+                <p>RC Patel Polytechnic</p>
+              </div>
+            </div>
+            <div class="tl-item">
+              <div class="tl-marker"></div>
+              <div class="tl-card">
+                <span class="tl-year score">90.20%</span>
+                <h4>SSC – 10th Standard</h4>
+                <p>Secondary Education Board</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ SKILLS ═══ -->
+  <section class="section dark-sec" id="skills">
+    <div class="sec-num">02</div>
+    <div class="container">
+      <div class="sec-head">
+        <h2>Tech <em>Stack</em></h2>
+        <div class="underline"></div>
+      </div>
+      <div class="bento-grid">
+        <div class="bento-card wide reveal-up" style="--acc:#b5ff4d">
+          <div class="bc-icon" style="color:#b5ff4d"><i class="fab fa-java"></i></div>
+          <div class="bc-info">
+            <h3>Java</h3>
+            <p>Core language for OOP, backend logic, and Android apps.</p>
+          </div>
+          <div class="bc-bar"><div class="bc-fill" style="--w:88%"></div></div>
+          <span class="bc-pct">88%</span>
+        </div>
+        <div class="bento-card reveal-up" style="--acc:#34d399">
+          <div class="bc-icon" style="color:#34d399"><i class="fab fa-android"></i></div>
+          <h3>Android Dev</h3>
+          <div class="bc-bar"><div class="bc-fill" style="--w:78%"></div></div>
+          <span class="bc-pct">78%</span>
+        </div>
+        <div class="bento-card reveal-up" style="--acc:#f97316">
+          <div class="bc-icon" style="color:#f97316"><i class="fab fa-html5"></i></div>
+          <h3>Web Dev</h3>
+          <div class="bc-bar"><div class="bc-fill" style="--w:82%"></div></div>
+          <span class="bc-pct">82%</span>
+        </div>
+        <div class="bento-card reveal-up" style="--acc:#a78bfa">
+          <div class="bc-icon" style="color:#a78bfa"><i class="fas fa-layer-group"></i></div>
+          <h3>OOP Concepts</h3>
+          <div class="bc-bar"><div class="bc-fill" style="--w:85%"></div></div>
+          <span class="bc-pct">85%</span>
+        </div>
+        <div class="bento-card reveal-up" style="--acc:#fbbf24">
+          <div class="bc-icon" style="color:#fbbf24"><i class="fas fa-sitemap"></i></div>
+          <h3>Data Structures</h3>
+          <div class="bc-bar"><div class="bc-fill" style="--w:80%"></div></div>
+          <span class="bc-pct">80%</span>
+        </div>
+        <div class="bento-card reveal-up" style="--acc:#f472b6">
+          <div class="bc-icon" style="color:#f472b6"><i class="fas fa-chart-bar"></i></div>
+          <h3>Data Analysis</h3>
+          <div class="bc-bar"><div class="bc-fill" style="--w:72%"></div></div>
+          <span class="bc-pct">72%</span>
+        </div>
+      </div>
+      <!-- Marquee -->
+      <div class="marquee">
+        <div class="marquee-inner">
+          <span>Java</span><span>Android Studio</span><span>Firebase</span><span>SQL</span>
+          <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Python</span>
+          <span>Git &amp; GitHub</span><span>Material Design</span><span>OOP</span><span>DSA</span>
+          <span>Java</span><span>Android Studio</span><span>Firebase</span><span>SQL</span>
+          <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Python</span>
+          <span>Git &amp; GitHub</span><span>Material Design</span><span>OOP</span><span>DSA</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ PROJECTS ═══ -->
+  <section class="section" id="projects">
+    <div class="sec-num">03</div>
+    <div class="container">
+      <div class="sec-head">
+        <h2>Selected <em>Projects</em></h2>
+        <div class="underline"></div>
+      </div>
+      <div class="proj-list">
+
+        <div class="proj-item reveal-up" style="--acc:#b5ff4d">
+          <div class="proj-num">001</div>
+          <div class="proj-content">
+            <div class="proj-header">
+              <h3>EcoSweep <span>Android App</span></h3>
+              <div class="proj-btns">
+                <a href="#" class="ico-btn"><i class="fab fa-github"></i></a>
+                <a href="#" class="ico-btn"><i class="fas fa-external-link-alt"></i></a>
+              </div>
+            </div>
+            <p>Eco-friendly Android application for environmental management with real-time data syncing and clean Material Design UI for seamless user experience.</p>
+            <ul>
+              <li><i class="fas fa-check"></i> Firebase Authentication &amp; Real-time Database</li>
+              <li><i class="fas fa-check"></i> Clean Material Design UI</li>
+              <li><i class="fas fa-check"></i> Live environmental data tracking</li>
+            </ul>
+            <div class="tags"><span>Java</span><span>Android</span><span>Firebase</span></div>
+          </div>
+          <div class="proj-icon-wrap"><i class="fas fa-leaf"></i></div>
+        </div>
+
+        <div class="proj-item reveal-up" style="--acc:#00c9ff">
+          <div class="proj-num">002</div>
+          <div class="proj-content">
+            <div class="proj-header">
+              <h3>Payroll <span>Management System</span></h3>
+              <div class="proj-btns">
+                <a href="#" class="ico-btn"><i class="fab fa-github"></i></a>
+                <a href="#" class="ico-btn"><i class="fas fa-external-link-alt"></i></a>
+              </div>
+            </div>
+            <p>A comprehensive GUI-based payroll system with SQL database integration, managing employee records, salaries, and attendance tracking efficiently.</p>
+            <ul>
+              <li><i class="fas fa-check"></i> GUI-based desktop application</li>
+              <li><i class="fas fa-check"></i> SQL database integration</li>
+              <li><i class="fas fa-check"></i> Employee, salary &amp; attendance management</li>
+            </ul>
+            <div class="tags"><span>Java</span><span>SQL</span><span>Swing GUI</span></div>
+          </div>
+          <div class="proj-icon-wrap"><i class="fas fa-money-check-alt"></i></div>
+        </div>
+
+        <div class="proj-item reveal-up" style="--acc:#a78bfa">
+          <div class="proj-num">003</div>
+          <div class="proj-content">
+            <div class="proj-header">
+              <h3>College Event <span>Management</span></h3>
+              <div class="proj-btns">
+                <a href="#" class="ico-btn"><i class="fab fa-github"></i></a>
+                <a href="#" class="ico-btn"><i class="fas fa-external-link-alt"></i></a>
+              </div>
+            </div>
+            <p>An Android application to streamline college event handling with student registrations, push notifications, and real-time updates.</p>
+            <ul>
+              <li><i class="fas fa-check"></i> Event registration system</li>
+              <li><i class="fas fa-check"></i> Push notification support</li>
+              <li><i class="fas fa-check"></i> Real-time event updates</li>
+            </ul>
+            <div class="tags"><span>Android</span><span>Firebase</span><span>Java</span></div>
+          </div>
+          <div class="proj-icon-wrap"><i class="fas fa-calendar-alt"></i></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ INTERNSHIP ═══ -->
+  <section class="section dark-sec" id="internship">
+    <div class="sec-num">04</div>
+    <div class="container">
+      <div class="sec-head">
+        <h2>Work <em>Experience</em></h2>
+        <div class="underline"></div>
+      </div>
+      <div class="exp-card reveal-up">
+        <div class="exp-left">
+          <div class="exp-logo"><i class="fas fa-building"></i></div>
+        </div>
+        <div class="exp-right">
+          <div class="exp-top">
+            <div>
+              <span class="exp-badge">Industrial Trainee</span>
+              <h3 class="exp-company">I-Tech Systems</h3>
+            </div>
+            <span class="exp-status"><i class="fas fa-circle"></i> Completed</span>
+          </div>
+          <p>Gained hands-on exposure to professional software development. Worked with Python for scripting and automation, participated in live projects, and developed a solid foundation in software engineering fundamentals in a real-world industrial environment.</p>
+          <div class="exp-tags">
+            <span><i class="fab fa-python"></i> Python</span>
+            <span><i class="fas fa-code-branch"></i> Live Projects</span>
+            <span><i class="fas fa-cogs"></i> Software Development</span>
+            <span><i class="fas fa-users"></i> Team Collaboration</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ CERTIFICATIONS + ACHIEVEMENTS ═══ -->
+  <section class="section" id="certifications">
+    <div class="sec-num">05</div>
+    <div class="container">
+      <div class="ca-grid">
+        <div class="ca-col">
+          <div class="sec-head left">
+            <h2>Certifi<em>cations</em></h2>
+            <div class="underline"></div>
+          </div>
+          <div class="cert-stack">
+            <div class="cert-row reveal-up" style="--cc:#60a5fa">
+              <div class="cert-ico"><i class="fas fa-chart-line"></i></div>
+              <div class="cert-info">
+                <h4>Deloitte Data Analytics Simulation</h4>
+                <span>Forage · Virtual Experience</span>
+              </div>
+              <i class="fas fa-medal cert-award"></i>
+            </div>
+            <div class="cert-row reveal-up" style="--cc:#f89820">
+              <div class="cert-ico"><i class="fab fa-java"></i></div>
+              <div class="cert-info">
+                <h4>Java Programming Certificate</h4>
+                <span>Certified Online Course</span>
+              </div>
+              <i class="fas fa-medal cert-award"></i>
+            </div>
+            <div class="cert-row reveal-up" style="--cc:#a78bfa">
+              <div class="cert-ico"><i class="fas fa-terminal"></i></div>
+              <div class="cert-info">
+                <h4>C Programming Certificate</h4>
+                <span>Certified Online Course</span>
+              </div>
+              <i class="fas fa-medal cert-award"></i>
+            </div>
+          </div>
+        </div>
+        <div class="ca-col">
+          <div class="sec-head left">
+            <h2>Achiev<em>ements</em></h2>
+            <div class="underline"></div>
+          </div>
+          <div class="ach-stack">
+            <div class="ach-row reveal-up">
+              <span class="ach-num">01</span>
+              <div><h4>Industrial Training</h4><p>Completed training at I-Tech Systems with distinction.</p></div>
+            </div>
+            <div class="ach-row reveal-up">
+              <span class="ach-num">02</span>
+              <div><h4>Technical Events</h4><p>Participated in multiple workshops, seminars &amp; coding events.</p></div>
+            </div>
+            <div class="ach-row reveal-up">
+              <span class="ach-num">03</span>
+              <div><h4>Continuous Learner</h4><p>Constantly upskilling through online platforms and real projects.</p></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ CONTACT ═══ -->
+  <section class="section dark-sec" id="contact">
+    <div class="sec-num">06</div>
+    <div class="container">
+      <div class="sec-head">
+        <h2>Let's <em>Connect</em></h2>
+        <div class="underline"></div>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-left">
+          <p class="contact-headline">Have an idea or opportunity?<br><em>I'd love to hear from you.</em></p>
+          <div class="contact-links">
+            <a href="#" class="c-row reveal-up">
+              <div class="c-ico" style="--ci:#0077b5"><i class="fab fa-linkedin-in"></i></div>
+              <div><strong>LinkedIn</strong><span>linkedin.com/in/chaitanyaedki</span></div>
+              <i class="fas fa-arrow-up-right-from-square c-arrow"></i>
+            </a>
+            <a href="#" class="c-row reveal-up">
+              <div class="c-ico" style="--ci:#e0e0e0"><i class="fab fa-github"></i></div>
+              <div><strong>GitHub</strong><span>github.com/chaitanyaedki</span></div>
+              <i class="fas fa-arrow-up-right-from-square c-arrow"></i>
+            </a>
+            <a href="mailto:chaitanya@email.com" class="c-row reveal-up">
+              <div class="c-ico" style="--ci:#b5ff4d"><i class="fas fa-envelope"></i></div>
+              <div><strong>Email</strong><span>chaitanya@email.com</span></div>
+              <i class="fas fa-arrow-up-right-from-square c-arrow"></i>
+            </a>
+          </div>
+        </div>
+        <form class="contact-form reveal-up" id="contact-form">
+          <div class="form-row">
+            <div class="fg floating">
+              <input type="text" id="fn" placeholder=" " required />
+              <label for="fn">Your Name</label>
+            </div>
+            <div class="fg floating">
+              <input type="email" id="fe" placeholder=" " required />
+              <label for="fe">Email Address</label>
+            </div>
+          </div>
+          <div class="fg floating">
+            <input type="text" id="fs" placeholder=" " />
+            <label for="fs">Subject</label>
+          </div>
+          <div class="fg floating">
+            <textarea id="fm" rows="4" placeholder=" " required></textarea>
+            <label for="fm">Your Message</label>
+          </div>
+          <button type="submit" class="send-btn" id="submit-btn">
+            <span>Send Message</span>
+            <i class="fas fa-paper-plane"></i>
+          </button>
+          <div class="form-success" id="form-success">
+            <i class="fas fa-check-circle"></i> Sent! I'll get back to you soon.
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ FOOTER ═══ -->
+  <footer class="footer">
+    <div class="footer-inner container">
+      <div class="footer-brand">
+        <span class="footer-logo">CE<em>.</em></span>
+        <p>Chaitanya Edki — Building tomorrow's solutions today.</p>
+      </div>
+      <div class="footer-nav">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="footer-socials">
+        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        <a href="mailto:chaitanya@email.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+      </div>
+    </div>
+    <div class="footer-copy container">
+      <p>© 2024 Chaitanya Edki · Crafted with <span>❤️</span> &amp; lots of coffee</p>
+    </div>
+  </footer>
+
+  <button class="scroll-top" id="scroll-top" aria-label="Back to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
